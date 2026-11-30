@@ -53,6 +53,12 @@ A JavaScript-based application built for pharmacy-related functionality and fron
 
 A simple and clean HTML-based CV/resume project showcasing styling and structure using pure HTML.
 
+### 4) Robotic Manipulator Simulation
+[![Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)]
+(https://github.com/KuldeepYadav099/robotic-manipulator-simulation) 
+
+Autonomous pick-and-place: the arm picks the box, carries it and places it at the target, then returns home.
+
 ---
 
 ## Connect With Me
