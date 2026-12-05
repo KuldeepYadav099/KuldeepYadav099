@@ -43,7 +43,7 @@ I’m a B.Tech Computer Science student passionate about coding, web development
 
 A Python-based machine learning project focused on sentiment analysis and text classification.
 
-### 2) Pharmacy App
+### 2) Pharmacy Web Application
 [![Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/pharmacy-app)
 
 A JavaScript-based application built for pharmacy-related functionality and frontend/backend web app development.
