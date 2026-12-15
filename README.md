@@ -10,7 +10,7 @@ I’m a B.Tech Computer Science student passionate about coding, web development
 - 🌱 Currently learning: Full Stack Development, ML, AI, and modern web tools
 - 💡 Interests: Python, JavaScript, HTML/CSS, NLP, Data Science, Web Apps
 - 🚀 Goal: Build impactful projects and keep growing as a developer
-- <img width="20" height="20" alt="website" src="https://github.com/user-attachments/assets/a478dc5c-1a64-41a3-b128-1419e9e63f45" /> My Portfolio is currently in development...........
+- <img width="20" height="20" alt="website" src="https://github.com/user-attachments/assets/a478dc5c-1a64-41a3-b128-1419e9e63f45" /> [Visit My Portfolio](https://kuldeep-yadav-portfolio.yvirendrasingh3.workers.dev/)
 
 ---
 
@@ -38,22 +38,28 @@ I’m a B.Tech Computer Science student passionate about coding, web development
 
 ## Featured Projects
 
-### 1) Sentiment Analysis Project
+### 1) Kuldeep Yadav Portfolio
+[![Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/Kuldeep-Yadav-portfolio)
+[![Website](https://img.shields.io/badge/Live-Website-00C2FF?style=for-the-badge&logo=cloudflare&logoColor=white)](https://kuldeep-yadav-portfolio.yvirendrasingh3.workers.dev/)
+
+A React and TypeScript portfolio website showcasing projects, skills, certificates, progress, and ways to connect.
+
+### 2) Sentiment Analysis Project
 [![Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/sentiment-analysis-project)
 
 A Python-based machine learning project focused on sentiment analysis and text classification.
 
-### 2) Pharmacy Web Application
+### 3) Pharmacy Web Application
 [![Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/pharmacy-app)
 
 A JavaScript-based application built for pharmacy-related functionality and frontend/backend web app development.
 
-### 3) CV Through HTML
+### 4) CV Through HTML
 [![Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/cv-through-html)
 
 A simple and clean HTML-based CV/resume project showcasing styling and structure using pure HTML.
 
-### 4) Robotic Manipulator Simulation
+### 5) Robotic Manipulator Simulation
 [![Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/robotic-manipulator-simulation)
 
 Autonomous pick-and-place: the arm picks the box, carries it and places it at the target, then returns home.
