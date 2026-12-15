@@ -14,6 +14,15 @@ I’m a B.Tech Computer Science student passionate about coding, web development
 
 ---
 
+## My Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KuldeepYadav099/KuldeepYadav099/output/github-contribution-grid-snake-dark.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KuldeepYadav099/KuldeepYadav099/output/github-contribution-grid-snake.svg">
+</picture>
+
+---
+
 ## Tech Stack
 
 ### Languages
