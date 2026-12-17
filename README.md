@@ -219,4 +219,3 @@ A machine learning project focused on understanding text sentiment and classifyi
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:22D3EE,100:090979&height=120&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:7C3AED,50:22D3EE,100:090979\&height=120\&section=footer\&animation=fadeIn)" width="100%" />
 
 \</div>
-
