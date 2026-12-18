@@ -1,103 +1,124 @@
 <div align="center">
 
-<img src="./assets/card.svg" width="100%" alt="Kuldeep Yadav, software developer profile card"/>
+<img src="./assets/hero.svg" width="100%" alt="Kuldeep Yadav, B.Tech CSE student and developer, shown as an animated terminal"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-7c5cff?style=for-the-badge&logo=cloudflare&logoColor=white)](https://kuldeep-yadav-portfolio.yvirendrasingh3.workers.dev/)
-[![Followers](https://img.shields.io/github/followers/KuldeepYadav099?style=for-the-badge&logo=github&color=22d3ee)](https://github.com/KuldeepYadav099?tab=followers)
-![Status](https://img.shields.io/badge/Status-Open_to_Work-f472b6?style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-7aa2f7?style=for-the-badge&logo=cloudflare&logoColor=1a1b26)](https://kuldeep-yadav-portfolio.yvirendrasingh3.workers.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-bb9af7?style=for-the-badge&logo=linkedin&logoColor=1a1b26)](https://www.linkedin.com/in/kuldeep-yadav-b526b043a/)
+[![Followers](https://img.shields.io/github/followers/KuldeepYadav099?style=for-the-badge&logo=github&color=7dcfff&labelColor=1a1b26)](https://github.com/KuldeepYadav099?tab=followers)
+![Status](https://img.shields.io/badge/Status-Open_to_Work-9ece6a?style=for-the-badge&labelColor=1a1b26)
 
 </div>
 
-## 👨‍💻 About Me
-
-- 🎓 B.Tech Computer Science and Engineering student at AKTU (2024–2028)
-- 🌐 Building full-stack web apps with React, Node, Express and MongoDB
-- 🧠 Working with machine learning and NLP
-- 🤖 Simulating robot arms with ROS
-- 💼 Open to work
-
-<img src="./assets/pipeline.svg" width="100%" alt="Code, build, test, deploy, improve"/>
-
-## 🧰 Tech Stack
+## `$ cat stack`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,vite,nodejs,express,mongodb,tailwind,git,github,vscode,linux,cloudflare&perline=8&theme=dark" alt="Tech stack"/>
+<img src="./assets/stack.svg" width="100%" alt="Tech stack as a terminal tree"/>
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,vite,nodejs,express,mongodb,tailwind,git,github,vscode,linux,cloudflare&perline=8&theme=dark" alt="Tech icons"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c5cff,50:22d3ee,100:f472b6&height=2" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7aa2f7,50:bb9af7,100:7dcfff&height=2" width="100%" alt=""/>
 
-## 🚀 Featured Projects
+## `$ ls projects`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="./assets/projects.svg" width="100%" alt="Projects as a terminal listing"/>
 
-### 🌐 Portfolio Website
-Projects, skills, certificates and progress in one place.
+<details>
+<summary><code>$ cd pharmacy-web-application</code> &nbsp;·&nbsp; <b>Pharmacy Web Application</b></summary>
+<br/>
 
-`React` `TypeScript` `Tailwind`
+A full-stack pharmacy platform where customers browse and order medicines and admins manage the store.
 
-[![Code](https://img.shields.io/badge/View_Code-111827?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/Kuldeep-Yadav-portfolio)
+| | |
+|:--|:--|
+| **Stack** | React (Vite), Node.js, Express, MongoDB |
+| **Integrations** | Stripe payments, Cloudinary image storage |
+| **Structure** | Customer frontend, admin panel, REST backend |
+| **Team** | Kuldeep Yadav, Vivek, Manish, Slok Sharma |
 
-</td>
-<td width="50%" valign="top">
+[![Code](https://img.shields.io/badge/View_Code-1a1b26?style=for-the-badge&logo=github&labelColor=1a1b26&color=7aa2f7)](https://github.com/KuldeepYadav099/Pharmacy-Web-Application)
 
-### 💊 Pharmacy Web App
-Full-stack pharmacy application, built as a team.
+</details>
 
-`React` `Express` `MongoDB` `Stripe`
+<details>
+<summary><code>$ cd robotic-manipulator-simulation</code> &nbsp;·&nbsp; <b>Robotic Manipulator Simulation</b></summary>
+<br/>
 
-[![Code](https://img.shields.io/badge/View_Code-111827?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/pharmacy-app)
+An autonomous pick-and-place simulation: the arm picks up a box, carries it to the target, places it and returns home.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+| | |
+|:--|:--|
+| **Robot** | 3-DOF RRR manipulator |
+| **Maths** | DH kinematics, forward and inverse (FK/IK) |
+| **Motion** | Cubic trajectory planning |
+| **Model** | URDF description, built in Python |
 
-### 🤖 Robotic Manipulator
-Autonomous pick-and-place simulation.
+[![Code](https://img.shields.io/badge/View_Code-1a1b26?style=for-the-badge&logo=github&labelColor=1a1b26&color=7aa2f7)](https://github.com/KuldeepYadav099/robotic-manipulator-simulation)
 
-`ROS` `URDF` `Kinematics`
+</details>
 
-[![Code](https://img.shields.io/badge/View_Code-111827?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/robotic-manipulator-simulation)
+<details>
+<summary><code>$ cd sentiment-analysis-project</code> &nbsp;·&nbsp; <b>Sentiment Analysis</b></summary>
+<br/>
 
-</td>
-<td width="50%" valign="top">
+A Python machine-learning project that classifies the sentiment of text.
 
-### 🧠 Sentiment Analysis
-Sentiment analysis and text classification.
+| | |
+|:--|:--|
+| **Stack** | Python, scikit-learn |
+| **Area** | NLP and text classification |
 
-`Python` `NLP` `scikit-learn`
+[![Code](https://img.shields.io/badge/View_Code-1a1b26?style=for-the-badge&logo=github&labelColor=1a1b26&color=7aa2f7)](https://github.com/KuldeepYadav099/sentiment-analysis-project)
 
-[![Code](https://img.shields.io/badge/View_Code-111827?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/sentiment-analysis-project)
+</details>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<details>
+<summary><code>$ cd Kuldeep-Yadav-portfolio</code> &nbsp;·&nbsp; <b>Personal Portfolio</b></summary>
+<br/>
 
-### 📄 CV Through HTML
+My personal website with projects, skills, certificates and progress.
+
+| | |
+|:--|:--|
+| **Stack** | React, TypeScript, Vite, Tailwind |
+| **Hosting** | Cloudflare Workers |
+
+[![Code](https://img.shields.io/badge/View_Code-1a1b26?style=for-the-badge&logo=github&labelColor=1a1b26&color=7aa2f7)](https://github.com/KuldeepYadav099/Kuldeep-Yadav-portfolio) [![Live](https://img.shields.io/badge/Live_Site-7dcfff?style=for-the-badge&labelColor=1a1b26)](https://kuldeep-yadav-portfolio.yvirendrasingh3.workers.dev/)
+
+</details>
+
+<details>
+<summary><code>$ cd cv-through-html</code> &nbsp;·&nbsp; <b>CV Through HTML</b></summary>
+<br/>
+
 My CV built as a web page.
 
-[![Code](https://img.shields.io/badge/View_Code-111827?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099/cv-through-html)
+| | |
+|:--|:--|
+| **Stack** | HTML, CSS |
 
-</td>
-</tr>
-</table>
+[![Code](https://img.shields.io/badge/View_Code-1a1b26?style=for-the-badge&logo=github&labelColor=1a1b26&color=7aa2f7)](https://github.com/KuldeepYadav099/cv-through-html)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c5cff,50:22d3ee,100:f472b6&height=2" width="100%" alt=""/>
+</details>
 
-## 📈 GitHub Activity
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7aa2f7,50:bb9af7,100:7dcfff&height=2" width="100%" alt=""/>
+
+## `$ git branch`
+
+<img src="./assets/branches.svg" width="100%" alt="Career branches: cloud, software engineering, ML and NLP, robotics"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7aa2f7,50:bb9af7,100:7dcfff&height=2" width="100%" alt=""/>
+
+## `$ git log --stats`
 
 <div align="center">
 
-<img src="https://img.shields.io/github/stars/KuldeepYadav099?style=for-the-badge&logo=github&color=7c5cff" alt="Total stars"/>
+<img src="https://streak-stats.demolab.com?user=KuldeepYadav099&theme=tokyonight&hide_border=true&background=1a1b26&ring=7aa2f7&fire=bb9af7&currStreakLabel=7dcfff" alt="GitHub streak"/>
 
-<img src="https://streak-stats.demolab.com?user=KuldeepYadav099&theme=tokyonight&hide_border=true" alt="Streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KuldeepYadav099&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KuldeepYadav099&bg_color=1a1b26&color=7aa2f7&line=bb9af7&point=ffffff&area=true&area_color=7aa2f7&hide_border=true" width="100%" alt="Contribution graph"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KuldeepYadav099/KuldeepYadav099/output/github-contribution-grid-snake-dark.svg">
@@ -106,17 +127,18 @@ My CV built as a web page.
 
 </div>
 
-## 🤝 Let’s Connect
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7aa2f7,50:bb9af7,100:7dcfff&height=2" width="100%" alt=""/>
+
+## `$ cat contact.json`
+
+<img src="./assets/contact.svg" width="100%" alt="Contact details as a JSON terminal"/>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github)](https://github.com/KuldeepYadav099)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7c5cff?style=for-the-badge&logo=cloudflare&logoColor=white)](https://kuldeep-yadav-portfolio.yvirendrasingh3.workers.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kuldeep_Yadav-bb9af7?style=for-the-badge&logo=linkedin&logoColor=1a1b26)](https://www.linkedin.com/in/kuldeep-yadav-b526b043a/)
+[![GitHub](https://img.shields.io/badge/GitHub-KuldeepYadav099-7aa2f7?style=for-the-badge&logo=github&logoColor=1a1b26)](https://github.com/KuldeepYadav099)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7dcfff?style=for-the-badge&logo=cloudflare&logoColor=1a1b26)](https://kuldeep-yadav-portfolio.yvirendrasingh3.workers.dev/)
 
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cff,50:22d3ee,100:f472b6&height=140&section=footer&text=Let%E2%80%99s%20build%20something&fontSize=26&fontColor=ffffff&animation=fadeIn" width="100%" alt="Let’s build something"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16161e,50:1a1b26,100:2a2b3d&height=110&section=footer" width="100%" alt=""/>
 
 </div>
