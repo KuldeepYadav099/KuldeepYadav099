@@ -118,8 +118,6 @@ My CV built as a web page.
 
 <img src="https://streak-stats.demolab.com?user=KuldeepYadav099&theme=tokyonight&hide_border=true&background=1a1b26&ring=7aa2f7&fire=bb9af7&currStreakLabel=7dcfff" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KuldeepYadav099&bg_color=1a1b26&color=7aa2f7&line=bb9af7&point=ffffff&area=true&area_color=7aa2f7&hide_border=true" width="100%" alt="Contribution graph"/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KuldeepYadav099/KuldeepYadav099/output/github-contribution-grid-snake-dark.svg">
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/KuldeepYadav099/KuldeepYadav099/output/github-contribution-grid-snake.svg">
